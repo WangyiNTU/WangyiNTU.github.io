@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "WANG Yi’s Homepage"
 title_separator          : "-"
 name                     : &name "Dr. WANG Yi"
-description              : &description "Research Assistant Professor (PI) in Hong Kong PolyU | Egocentric Vision | Agentic AI | Embodied Intelligence"
+description              : &description "Senior Researcher at CTSIRI | Computer Vision | Physical AI | PI"
 url                      : https://wangyintu.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "WangyiNTU/WangyiNTU.github.io"
@@ -86,15 +86,15 @@ analytics:
 author:
   name             : "Dr. WANG Yi"
   avatar           : "profile2.png"
-  bio              : "Research Assistant Professor (PI) in Hong Kong PolyU | Egocentric Vision | Agentic AI | Embodied Intelligence"
-  location         :
+  bio              : "Senior Researcher at CTSIRI | Computer Vision | Physical AI | PI"
+  location         : "Singapore"
   employer         : 
   pubmed           :
   orcid            : "https://orcid.org/0000-0001-8659-4724"
   googlescholar    : "https://scholar.google.com.sg/citations?user=MAG909MAAAAJ&hl=en"
   email            : "ethyn-yiwang@outlook.com"
   researchgate     : "https://www.researchgate.net/profile/Yi-Wang-569" # example: "https://www.researchgate.net/profile/yourprofile"
-  uri              : "https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/dr-wang-yi/"
+  uri              :
   bitbucket        :
   codepen          :
   dribbble         :

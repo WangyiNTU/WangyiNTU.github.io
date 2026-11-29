@@ -8,7 +8,9 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am currently a [Research Assistant Professor](https://research.polyu.edu.hk/en/persons/yi-wang-3) (PI) in the Department of Electrical and Electronic Engineering ([EEE](https://www.polyu.edu.hk/eie/)), The Hong Kong Polytechnic University (香港理工大学, [PolyU](https://www.polyu.edu.hk/)). I am also working in the JC STEM Lab of Machine Learning and Computer Vision with [Prof. CHAU Lap Pui](https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/prof-chau-lap-pui/). My research interests include __Egocentric Vision, Embodied Intelligence, Agentic AI, and Trustworthy AI__.
+Welcome! I am a **Senior Researcher and Principal Investigator (PI)** at **China Telecom Singapore Innovation Research Institute (CTSIRI)**, where I am responsible for research and development in **computer vision and physical AI**. My research interests include __Egocentric Vision, Embodied Intelligence, Agentic AI, and Trustworthy AI__.
+
+Previously, I served as a **Research Assistant Professor and Principal Investigator** in the Department of Electrical and Electronic Engineering ([EEE](https://www.polyu.edu.hk/eie/)) at **The Hong Kong Polytechnic University** (香港理工大学, [PolyU](https://www.polyu.edu.hk/)) from **April 2023 to November 2026**, working in the JC STEM Lab of Machine Learning and Computer Vision with [Prof. CHAU Lap Pui](https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/prof-chau-lap-pui/). I continue to supervise PolyU research students.
 
 I received BEng in Electronic and Information Engineering and MEng in Signal and Information Processing from Northwestern Polytechnical University (西北工业大学, [NPU](https://en.nwpu.edu.cn/)), China, and earned PhD in the School of Electrical and Electronic Engineering ([EEE](https://www.ntu.edu.sg/eee/)) from Nanyang Technological University (南洋理工大学，[NTU](https://www.ntu.edu.sg/)), Singapore, in 2021, supervised by Prof. CHAU Lap Pui (formerly at NTU, now at PolyU).
 
@@ -118,6 +120,7 @@ Prior to joining PolyU, I worked as a Research Fellow in EEE at NTU until March 
 </section>
 
 ## News
+* [2026.11] I joined **China Telecom Singapore Innovation Research Institute (CTSIRI)** as a **Senior Researcher and Principal Investigator**, working on **computer vision and physical AI**.
 * [2026.10] I was invited to serve as __Associate Editor__ at [IEEE ICRA 2027](https://2027.ieee-icra.org/).
 * [2026.09] I was invited to serve as __Area Chair__ at [ICLR 2027](https://iclr.cc/Conferences/2027) (__CCF-A__)
 * [2026.09] [**IEEE TPAMI**] (IF: 20.4) LLM-Agnostic Semantic Representation Attack, [Code](https://github.com/JiaweiLian/SRA) [Link](https://doi.org/10.1109/TPAMI.2026.3735535)
@@ -170,9 +173,11 @@ Prior to joining PolyU, I worked as a Research Fellow in EEE at NTU until March 
 ## Recruitment/招生
 <strong>Preferred email: <a href="mailto:{{ site.author.email | replace: '@', '&#64;' }}" aria-label="ethyn-yiwang at outlook.com">ethyn-yiwang<i class="fas fa-at" aria-hidden="true"></i>outlook.com</a></strong> <em>(my PolyU email will expire after Nov 2026)</em>
 
-Our group are actively recruiting self-motivated PhD and MPhil (self-finance) students with expertise in embodied intelligence, agentic AI, spatial intelligence, and computer vision, to join our research group at the Hong Kong Polytechnic University. Strong candidates can contact me to be nominated for [Hong Kong PhD Fellowship Scheme (HKPFS)](https://www.polyu.edu.hk/gs/prospective-students/hkpfs/), [PolyU Presidential PhD Fellowship](https://www.polyu.edu.hk/gs/prospective-students/fellowship-scholarship-schemes/pppfs/), [Joint PhD Supervision Leading to PolyU degree](https://www.polyu.edu.hk/gs/prospective-students/collaborative-phd-programmes/joint-phd-supervision-programmes-leading-to-a-polyu-degree/), and [Joint PhD Supervision](https://www.polyu.edu.hk/gs/prospective-students/collaborative-phd-programmes/joint-phd-supervision-schemes/) (specific universities/institutes). More application information can be found in the [application guide](https://www.polyu.edu.hk/gs/prospective-students/how-to-apply/), [RPgAdmission System](https://rpgadmission.polyu.edu.hk/), and [PhD Info Week 2026](https://www.polyu.edu.hk/gs/news-and-events/phd-info-week-2026/).
+We are recruiting **researchers at CTSIRI** to work on **computer vision and physical AI**. Interested candidates are welcome to contact me with their CV and research interests.
 
-Due to the high volume of emails, only applicants shortlisted for an interview will receive a reply.
+For prospective **PhD and MPhil applicants to PolyU**, I can shortlist suitable candidates and recommend them to relevant PolyU faculty members.
+
+Due to the high volume of emails, only candidates shortlisted for an interview will receive a reply.
 
 
 <!---

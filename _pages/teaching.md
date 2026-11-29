@@ -3,7 +3,7 @@ permalink: /teaching/
 title: "Teaching"
 ---
 
-2023 - Now: I independently deliver a post-graduate course: EIE546 [Video Technology](https://www.polyu.edu.hk/eee/-/media/department/eee/content/study/subject-syllabi/eee-subject-syllabi/msc-subjects/2023-2024/eie546.pdf) (View the Introductory Video [here](https://www.eie.polyu.edu.hk/prog/syllabus/EIE546_Promotion.mp4)) in [Hong Kong PolyU](https://www.polyu.edu.hk/). 
+**2023 - 2026:** I independently taught the postgraduate course **EIE546: [Video Technology](https://www.polyu.edu.hk/eee/-/media/department/eee/content/study/subject-syllabi/eee-subject-syllabi/msc-subjects/2023-2024/eie546.pdf)** at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/) (View the Introductory Video [here](https://www.eie.polyu.edu.hk/prog/syllabus/EIE546_Promotion.mp4)).
 
 - Impact: Enrollment more than doubled from 87 students in 2023 to **193** students in 2025.
 - Evaluation: Consistently received exceptional scores in Student Feedback Questionnaires, with a score of **4.9**/5 (2025).

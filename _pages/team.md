@@ -5,6 +5,10 @@ permalink: /team/
 author_profile: true
 ---
 
+## PolyU Research Team - April 2023 to November 2026
+
+This page records the research team during my tenure as a **Research Assistant Professor and Principal Investigator at The Hong Kong Polytechnic University** from **April 2023 to November 2026**.
+
 **Lab Name**
 - JC STEM Lab of Machine Learning and Computer Vision
   (Built in 2024)​
@@ -13,7 +17,7 @@ author_profile: true
 - Prof. [CHAU Lap Pui](https://www.polyu.edu.hk/en/eee/people/academic-staff-and-teaching-staff/prof-chau-lap-pui/), Global STEM Scholar, IEEE Fellow​
 
 **Collaborator, Team Leader**
-- Dr. [WANG Yi](https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/dr-wang-yi/), Research Assistant Professor​
+- Dr. [WANG Yi](https://www.polyu.edu.hk/eee/people/academic-staff-and-teaching-staff/dr-wang-yi/), Research Assistant Professor and PI, PolyU (Apr 2023 - Nov 2026)
 
 **Team Members** 
 - 4 Postdoc Fellow ([XU Huaiyuan](https://huaiyuanxu.github.io/), ZHENG Ying, [CUI Yawen](https://scholar.google.com/citations?user=Er0gOskAAAAJ&hl=zh-CN), [YANG Chuang](https://omtcyang.github.io/))
